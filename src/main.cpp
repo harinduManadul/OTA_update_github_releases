@@ -5,12 +5,24 @@
 #include <Preferences.h>
 #define LED_BUILTIN 2
 
+#ifndef WIFI_SSID
+#define WIFI_SSID "AndroidAP"
+#endif
+
+#ifndef WIFI_PASSWORD
+#define WIFI_PASSWORD "hoshimimiyabi"
+#endif
+
+#ifndef FIRMWARE_URL
+#define FIRMWARE_URL "https://github.com/harindu-cell/TB_fw/releases/download/v1.0.0/esp_blink.ino.bin"
+#endif
+
 // WiFi credentials
-const char *ssid = "AndroidAP";
-const char *password = "hoshimimiyabi";
+const char *ssid = WIFI_SSID;
+const char *password = WIFI_PASSWORD;
 
 // GitHub release URL for firmware binary
-const char *firmwareUrl = "https://github.com/harindu-cell/TB_fw/releases/download/v1.0.0/esp_blink.ino.bin";
+const char *firmwareUrl = FIRMWARE_URL;
 
 // Failure protection constants
 const int MAX_RETRY_ATTEMPTS = 3;
